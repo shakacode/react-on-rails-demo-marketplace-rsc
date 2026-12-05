@@ -15,7 +15,7 @@ overrides:
   js-yaml@4: ^4.3.1
   lodash: 4.18.1
   nanoid: ^3.3.18
-  react-on-rails: 17.3.0-rc.0
+  react-on-rails: 17.3.0
   shakapacker: 10.3.2
   uuid@8: ^11.1.1
   nanoid@3: ^3.3.18
@@ -113,11 +113,11 @@ importers:
         specifier: ^5.1.4
         version: 5.1.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-on-rails-pro:
-        specifier: 17.3.0-rc.0
-        version: 17.3.0-rc.0(ioredis@5.11.1)(react-dom@19.3.1(react@19.3.1))(react-on-rails-rsc@19.3.2(@rspack/core@2.2.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.110.3))(react@19.3.1)
+        specifier: 17.3.0
+        version: 17.3.0(ioredis@5.11.1)(react-dom@19.3.1(react@19.3.1))(react-on-rails-rsc@19.3.2(@rspack/core@2.2.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.110.3))(react@19.3.1)
       react-on-rails-pro-node-renderer:
-        specifier: 17.3.0-rc.0
-        version: 17.3.0-rc.0(@opentelemetry/api@1.9.1)(@opentelemetry/instrumentation@0.220.0(@opentelemetry/api@1.9.1))(@opentelemetry/resources@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/semantic-conventions@1.43.0)(@sentry/node@10.70.0(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1)))
+        specifier: 17.3.0
+        version: 17.3.0(@opentelemetry/api@1.9.1)(@opentelemetry/instrumentation@0.220.0(@opentelemetry/api@1.9.1))(@opentelemetry/resources@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/semantic-conventions@1.43.0)(@sentry/node@10.70.0(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1)))
       react-on-rails-rsc:
         specifier: 19.3.2
         version: 19.3.2(@rspack/core@2.2.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.110.3)
@@ -5680,8 +5680,8 @@ packages:
       react: ^0.14.0 || ^15.0.0 || ^16 || ^17 || ^18 || ^19
       react-dom: ^0.14.0 || ^15.0.0 || ^16 || ^17 || ^18 || ^19
 
-  react-on-rails-pro-node-renderer@17.3.0-rc.0:
-    resolution: {integrity: sha512-iLWOrf+rH89n9Pbx1wjQUFSMUHnpoyrr9hJdU3MsFY6sMfJ6oOGdYG+DaPXIVXV2yfcMekWeRSdLOgh7juvF7g==}
+  react-on-rails-pro-node-renderer@17.3.0:
+    resolution: {integrity: sha512-sckf/Cyi7rhi5V7BEi1M+NZN00zoMMRKHZcrrTn4bTxHOKTUIZ3jcy+tMYlOI9SY1ubOijFBEntemRzSrGLlhg==}
     engines: {node: '>=20.19.0'}
     peerDependencies:
       '@fastify/otel': '>=0.18.0 <1.0.0'
@@ -5722,8 +5722,8 @@ packages:
       '@sentry/tracing':
         optional: true
 
-  react-on-rails-pro@17.3.0-rc.0:
-    resolution: {integrity: sha512-rSa3g5hY0dcv6MmcGQBr+cIG+eArevn/zEbDuHxr1TM7lUn9+v4fw7AYTZvEO52MFn/7Ak5TKeMKoShc91fDAg==}
+  react-on-rails-pro@17.3.0:
+    resolution: {integrity: sha512-gCbuRWSLw4IV8cAXpLQ6WztoSilIlqdC9Y9d8+uHzY+tIjcm3QG4QvjEGO/+HiSDxRU+N2Dzv6u5hXYmffRvhQ==}
     peerDependencies:
       '@tanstack/react-router': '>=1.139.0 <2.0.0'
       ioredis: '>= 5'
@@ -5749,8 +5749,8 @@ packages:
       '@rspack/core':
         optional: true
 
-  react-on-rails@17.3.0-rc.0:
-    resolution: {integrity: sha512-vn+bXQTECSbd1O46Lq4NCf9/ExGsabI5Rvx3ZsoF41f9KFwD5bPBXYzBqpjf+mqdXP/+C3C5JcH6Q9Az4Q4SPA==}
+  react-on-rails@17.3.0:
+    resolution: {integrity: sha512-IaQFDuGn+9xGu8coGBV+4prD3wNZGK/16eM5jhuDwPggirCJDTC/NVbVqAThAaTrhEFKy+un2RN60pIh+lO3cg==}
     peerDependencies:
       react: '>= 16'
       react-dom: '>= 16'
@@ -12572,7 +12572,7 @@ snapshots:
       react-lifecycles-compat: 3.0.4
       warning: 4.0.3
 
-  react-on-rails-pro-node-renderer@17.3.0-rc.0(@opentelemetry/api@1.9.1)(@opentelemetry/instrumentation@0.220.0(@opentelemetry/api@1.9.1))(@opentelemetry/resources@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/semantic-conventions@1.43.0)(@sentry/node@10.70.0(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))):
+  react-on-rails-pro-node-renderer@17.3.0(@opentelemetry/api@1.9.1)(@opentelemetry/instrumentation@0.220.0(@opentelemetry/api@1.9.1))(@opentelemetry/resources@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/semantic-conventions@1.43.0)(@sentry/node@10.70.0(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))):
     dependencies:
       '@fastify/formbody': 8.0.2
       '@fastify/multipart': 9.4.0
@@ -12589,11 +12589,11 @@ snapshots:
       '@opentelemetry/semantic-conventions': 1.43.0
       '@sentry/node': 10.70.0(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))
 
-  react-on-rails-pro@17.3.0-rc.0(ioredis@5.11.1)(react-dom@19.3.1(react@19.3.1))(react-on-rails-rsc@19.3.2(@rspack/core@2.2.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.110.3))(react@19.3.1):
+  react-on-rails-pro@17.3.0(ioredis@5.11.1)(react-dom@19.3.1(react@19.3.1))(react-on-rails-rsc@19.3.2(@rspack/core@2.2.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.110.3))(react@19.3.1):
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      react-on-rails: 17.3.0-rc.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react-on-rails: 17.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     optionalDependencies:
       ioredis: 5.11.1
       react-on-rails-rsc: 19.3.2(@rspack/core@2.2.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.110.3)
@@ -12611,7 +12611,7 @@ snapshots:
     optionalDependencies:
       '@rspack/core': 2.2.2
 
-  react-on-rails@17.3.0-rc.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-on-rails@17.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
