@@ -31,7 +31,7 @@ This is a curated tour. [The route contract](./spec/support/route_contract.rb) l
 
 ## Run locally
 
-Prerequisites: Ruby **3.4.9**, PostgreSQL, Node **22.12+** (or a supported Node 20 release listed in [package.json](./package.json)), and pnpm **9.15.2**. Ruby and JavaScript dependencies are pinned in [Gemfile](./Gemfile) and [package.json](./package.json).
+Prerequisites: Ruby **3.4.13**, PostgreSQL, Node **22.12+** (or a supported Node 20 release listed in [package.json](./package.json)), and pnpm **9.15.2**. Ruby and JavaScript dependencies are pinned in [Gemfile](./Gemfile) and [package.json](./package.json).
 
 ```bash
 bundle install
