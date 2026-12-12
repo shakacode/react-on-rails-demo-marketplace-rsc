@@ -12,7 +12,7 @@ This repo exists to make SSR, client components, and React Server Components eas
 
 ## Local setup
 
-1. Install Ruby `3.4.13`, PostgreSQL, and Node `22.22.3` (`.node-version`; 22.22.2 or newer is required), and pnpm `9.15.2`.
+1. Install Ruby `3.4.13`, PostgreSQL, and Node `22.22.3` (`.node-version`; `engines` in `package.json` lists the other supported versions), and pnpm `9.15.2`.
 2. Install dependencies:
 
    ```bash

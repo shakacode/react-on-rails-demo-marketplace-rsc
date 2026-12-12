@@ -2,8 +2,8 @@
 ARG RUBY_VERSION=3.4.13
 FROM ruby:${RUBY_VERSION}-slim AS base
 
-# Keep in sync with .node-version. Node 22.22.2+ is required: ShakaPerf's
-# native addon builds with node-gyp 13.2.0 during `pnpm install`.
+# Keep in sync with .node-version. ShakaPerf's native addon builds with
+# node-gyp 13.2.0 during `pnpm install`; see `engines` in package.json.
 ENV NODE_VERSION=22.22.3
 ENV PNPM_VERSION=9.15.2
 
