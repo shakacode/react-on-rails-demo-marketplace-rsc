@@ -32,6 +32,7 @@ on:
       - 'scripts/rsc-error-redaction.test.mjs'
       - '.verify-routes.js'
       - 'node-renderer.js'
+      - '.node-version'
       - 'package.json'
       - 'pnpm-lock.yaml'
       - '.github/workflows/rsc-rspack-e2e.yml'
@@ -97,7 +98,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version-file: .node-version
 
       # corepack respects each repo's `packageManager` field, so the demo
       # (pnpm 9.x), react_on_rails (pnpm 10.x) and react_on_rails_rsc (yarn) each
