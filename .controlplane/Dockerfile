@@ -2,7 +2,9 @@
 ARG RUBY_VERSION=3.4.13
 FROM ruby:${RUBY_VERSION}-slim AS base
 
-ENV NODE_VERSION=20.19.5
+# Keep in sync with .node-version. Node 22.22.2+ is required: ShakaPerf's
+# native addon builds with node-gyp 13.2.0 during `pnpm install`.
+ENV NODE_VERSION=22.22.3
 ENV PNPM_VERSION=9.15.2
 
 # Install system dependencies
@@ -15,10 +17,11 @@ RUN apt-get update && apt-get install -y \
       postgresql-client \
     && rm -rf /var/lib/apt/lists/*
 
-# Install Node.js
-RUN curl -fsSL https://deb.nodesource.com/setup_20.x | bash - \
-    && apt-get install -y nodejs \
-    && rm -rf /var/lib/apt/lists/*
+# Install Node.js, pinned to NODE_VERSION
+RUN curl -fsSL "https://deb.nodesource.com/setup_${NODE_VERSION%%.*}.x" | bash - \
+    && apt-get install -y "nodejs=${NODE_VERSION}-1nodesource1" \
+    && rm -rf /var/lib/apt/lists/* \
+    && node --version
 
 # Install pnpm and yarn (yarn is needed to "prepare" git-hosted packages
 # whose own scripts shell out to yarn — e.g. react-on-rails-rsc)

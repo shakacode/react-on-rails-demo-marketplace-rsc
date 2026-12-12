@@ -16,7 +16,7 @@ check() {
 }
 
 # Core tools
-check node    "Install Node.js >= 20.6 (mise, nvm, or https://nodejs.org)"
+check node    "Install Node.js 22.22.3 from .node-version (mise, nvm, or https://nodejs.org)"
 check pnpm    "Install pnpm (corepack enable && corepack prepare pnpm@latest --activate)"
 check ruby    "Install Ruby 3.4+ (mise install ruby)"
 check bundle  "Install Bundler (gem install bundler)"
