@@ -32,6 +32,7 @@ on:
       - 'scripts/rsc-error-redaction.test.mjs'
       - '.verify-routes.js'
       - 'node-renderer.js'
+      - '.node-version'
       - 'package.json'
       - 'pnpm-lock.yaml'
       - '.github/workflows/rsc-rspack-e2e.yml'
