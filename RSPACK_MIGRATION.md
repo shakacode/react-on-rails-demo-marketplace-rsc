@@ -26,7 +26,7 @@ CLIENT_BUNDLE_ONLY=yes SHAKAPACKER_ASSETS_BUNDLER=rspack npx @rspack/cli build -
 
 ## Prerequisites
 
-- **Node.js 20.19.0+ or 22.12.0+** (required by Shakapacker 10.1 and `@rspack/core` v2)
+- **Node.js 22.22.3** (pinned in `.node-version`). Shakapacker 10.1 and `@rspack/core` v2 accept 20.19.0+ or 22.12.0+, but ShakaPerf's node-gyp 13 narrows this repo to the `engines` range in `package.json`
 - Packages: `@rspack/core @rspack/cli @rspack/plugin-react-refresh rspack-manifest-plugin`
 
 ## Build performance
