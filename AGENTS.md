@@ -43,11 +43,23 @@ When running ShakaPerf performance measurements:
 - Do not rely on per-stage `summary` objects in JSON reports — they are upstream
   WIP (shakaperf#68). Use the HTML report for numeric detail.
 
-## Agent Workflow Configuration
+## Shaka configuration
 
-Portable shared skills resolve this repo's commands and policy through:
-- **Shaka commands** — run `.agents/shaka/bin/<name>` (`setup`, `validate`, `test`); see `.agents/bin/README.md`. A missing script means that capability is n/a here.
-- **Shaka delivery settings** — `.agents/shaka/config.yml`; human constraints remain in this file.
+Before acting on this repository's Shaka settings:
+
+- Confirm the repository with `gh repo view --json owner,visibility,defaultBranchRef`. Where
+  GitHub refuses GraphQL, use the trusted installed `shaka repo view OWNER/REPO` instead.
+- Resolve the default branch to its current commit, `SHA`. Load and validate the
+  settings with the trusted installed `shaka seam check --root . --ref SHA` command.
+  Without `--ref`, the command grants no policy or merge authority.
+- Run the fixed command paths it reports from the candidate checkout. Inspect any
+  candidate change to those commands before running them, and never rebuild their
+  behavior from prose.
+- `shaka seam check --root . --local` checks the checkout's syntax only and grants
+  no policy.
+
+`AGENTS.md` keeps the boundaries only a person can set.
+
 - **QA-stress seam** — the `qa_stress:` block in `.agents/qa-stress.yml` declares the contract for `/qa-stress` runs. Additional wrappers: `.agents/bin/{serve,seed,reset}`. See `.agents/bin/README.md` for details.
 
 For QA-stress runs, read `.agents/qa-stress.yml` wherever the shared skill requests the QA contract from `.agents/agent-workflow.yml`. The Shaka delivery configuration contains only validated Shaka settings.
